@@ -1,15 +1,21 @@
 {
-  "name": "Sony α7 III – Fotoassistent",
-  "short_name": "Sony FotoCoach",
-  "description": "Digitaler Fotoassistent für die Sony Alpha 7 III",
-  "start_url": "./index.html",
+  "name": "Sony a7 III Fotoassistent PRO",
+  "short_name": "Sony Foto PRO",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
   "background_color": "#10141b",
   "theme_color": "#171b23",
   "icons": [
-    {"src":"icon-192.png","sizes":"192x192","type":"image/png"},
-    {"src":"icon-512.png","sizes":"512x512","type":"image/png"}
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
   ]
 }
