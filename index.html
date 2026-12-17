@@ -28,7 +28,7 @@ nav{position:fixed;bottom:0;left:0;right:0;z-index:10;display:grid;grid-template
 nav button{border:0;background:transparent;color:var(--muted);font-size:10px;padding:5px 1px;border-radius:9px}nav button span{display:block;font-size:19px;margin-bottom:2px}nav button.active{background:#344052;color:white}
 select{width:100%;padding:11px;border-radius:10px;background:var(--panel2);color:var(--text);border:1px solid var(--line);margin:5px 0 12px}
 .note{border-left:3px solid var(--accent);padding:9px 12px;background:var(--panel);font-size:13px;color:#d9e0e8;border-radius:0 9px 9px 0}
-a{color:var(--accent2)}footer{text-align:center;color:var(--muted);font-size:11px;margin:20px 0}
+a{color:var(--accent2)}details{padding:10px 0;border-top:1px solid var(--line)}details p{color:var(--muted);font-size:13px;margin:8px 0 2px}summary{cursor:pointer}footer{text-align:center;color:var(--muted);font-size:11px;margin:20px 0}
 @media(min-width:600px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
 </head>
@@ -51,29 +51,52 @@ a{color:var(--accent2)}footer{text-align:center;color:var(--muted);font-size:11p
  <button class="btn" id="copy">Einstellungen kopieren</button>
 </section>
 <section id="focus" class="hidden">
- <h2>Autofokus verstehen</h2><p class="muted">Die wichtigsten Fokusmodi deiner Sony A7 III.</p>
- <div class="card"><b>AF-S – Einzelbild-AF</b><p>Für unbewegte Motive, Architektur, Stillleben und ruhige Porträts.</p></div>
- <div class="card"><b>AF-C – Nachführ-AF</b><p>Für laufende Personen, Kinder, Tiere und bewegte Motive. Der Fokus wird kontinuierlich nachgeführt.</p></div>
- <div class="card"><b>AF-A – Automatisch</b><p>Die Kamera entscheidet situationsabhängig zwischen AF-S und AF-C.</p></div>
- <div class="card"><b>DMF – Direkte manuelle Fokussierung</b><p>Autofokus mit anschließender manueller Feinjustierung.</p></div>
- <div class="card"><b>MF – Manueller Fokus</b><p>Du stellst selbst scharf. Sinnvoll bei Nacht, Makro und kontrollierten Studiomotiven.</p></div>
- <div class="card"><b>Fokusfeld</b><p><b>Breit:</b> gesamtes Bildfeld · <b>Zone:</b> ausgewählter Bereich · <b>Flexible Spot:</b> selbst gewählter Fokuspunkt · <b>Erweiterter Flexible Spot:</b> Fokuspunkt mit unterstützenden Nachbarfeldern.</p></div>
- <div class="note">Die A7 III besitzt Augen-AF für Menschen. Die Funktion ist nicht mit den KI-Motiv-Erkennungssystemen neuerer Sony-Generationen gleichzusetzen.</div>
+ <h2>Autofokus-Coach</h2><p class="muted">Praxisorientierte Empfehlungen für die Sony α7 III (ILCE-7M3).</p>
+ <div class="card"><b>AF-S – Einzelbild-AF</b><p>Für unbewegte Motive, Architektur, Stillleben und ruhige Porträts. Halb gedrückt fokussieren, Fokus halten und dann auslösen.</p><p class="muted">Start: Einzelaufnahme · Flexible Spot S/M · Augen-AF bei ruhigen Porträts.</p></div>
+ <div class="card"><b>AF-C – Nachführ-AF</b><p>Für laufende Personen, Kinder, Tiere und bewegte Motive. Die Kamera führt den Fokus kontinuierlich nach.</p><p class="muted">Start: AF-C · Serienaufnahme Low oder Mid · Fokusfeld Zone oder Erweit. Flexible Spot.</p></div>
+ <div class="card"><b>AF-A – Automatisch</b><p>Die Kamera entscheidet situationsabhängig zwischen AF-S und AF-C. Für kontrollierte Shootings ist die bewusste Wahl von AF-S oder AF-C meist berechenbarer.</p></div>
+ <div class="card"><b>DMF – Direkte manuelle Fokussierung</b><p>Autofokus mit anschließender manueller Feinjustierung. Praktisch bei statischen Motiven, wenn du den Fokuspunkt exakt setzen möchtest.</p></div>
+ <div class="card"><b>MF – Manueller Fokus</b><p>Du stellst selbst scharf. Nutze Fokusvergrößerung und Kantenanhebung (Peaking) als Hilfen. Sinnvoll bei Nacht, Makro, Produkten und Video.</p></div>
+ <div class="card"><b>Fokusfeld richtig wählen</b><p><b>Breit:</b> Kamera wählt im gesamten Bildfeld. <b>Zone:</b> begrenzter Bereich, gut für Bewegung. <b>Mitte:</b> zentrales Motiv. <b>Flexible Spot S/M/L:</b> präzise Positionierung. <b>Erweit. Flexible Spot:</b> gewählter Punkt mit Unterstützung der Umgebung.</p></div>
+ <div class="card"><b>Augen-AF der α7 III</b><p>Die α7 III bietet Augen-AF für Menschen. Weise die Funktion bei Bedarf einer benutzerdefinierten Taste zu und aktiviere sie während der Fokussierung. Bei seitlich abgewandten Gesichtern, verdeckten Augen oder sehr wenig Licht kann die Erkennung unzuverlässig sein – dann Flexible Spot verwenden.</p></div>
+ <div class="card"><b>Empfohlene Startprofile</b><p><b>Portrait:</b> AF-C oder AF-S bei ruhiger Pose, Augen-AF, Einzelaufnahme. <b>Sport:</b> AF-C, Zone, Serienaufnahme Mid/Hi. <b>Immobilien:</b> AF-S, Flexible Spot, Stativ. <b>Makro:</b> MF oder AF-S, Fokusvergrößerung.</p></div>
+ <div class="note">Die α7 III hat keine moderne KI-Motiverkennung für Tiere/Fahrzeuge wie neuere Sony-Generationen. Die Empfehlungen sind Startpunkte; Firmware, Objektiv und Motiv beeinflussen die Leistung.</div>
 </section>
 <section id="light" class="hidden">
  <h2>Licht- & Blitzassistent</h2><p class="muted">Wähle den gewünschten Look.</p><div class="grid" id="lightGrid"></div><div class="card" id="lightResult">Wähle ein Licht-Setup aus.</div>
  <div class="note">Die reguläre Blitzsynchronzeit der A7 III beträgt bis zu 1/250 s. Für kürzere Zeiten brauchst du einen kompatiblen Blitz mit HSS (High Speed Sync).</div>
 </section>
 <section id="tools" class="hidden">
- <h2>Kamera-Werkzeuge</h2><div class="card"><b>Belichtungs-Grundregeln</b>
+ <h2>Profi-Werkzeuge</h2>
+ <div class="card"><b>Belichtungs-Grundregeln</b>
  <label class="muted" for="ap">Blende</label><select id="ap"><option>1.4</option><option>1.8</option><option selected>2.8</option><option>4</option><option>5.6</option><option>8</option><option>11</option><option>16</option><option>22</option></select>
  <label class="muted" for="sh">Verschlusszeit</label><select id="sh"><option>1/30</option><option>1/60</option><option selected>1/125</option><option>1/250</option><option>1/500</option><option>1/1000</option><option>1/2000</option></select>
  <label class="muted" for="iso">ISO</label><select id="iso"><option>100</option><option>200</option><option>400</option><option selected>800</option><option>1600</option><option>3200</option><option>6400</option><option>12800</option></select>
  <p class="muted" id="toolExplain">Große Blendenöffnung: viel Licht und geringe Schärfentiefe.</p></div>
- <div class="card"><b>Video-Grundeinstellung</b><p>Für einen natürlichen Bewegungsablauf: 25 Bilder/s mit 1/50 s Verschlusszeit. Für 50 Bilder/s etwa 1/100 s. Belichtung über Blende, ISO und gegebenenfalls ND-Filter anpassen.</p></div>
- <div class="card"><b>Wichtige Praxisregeln</b><p>Bewegung einfrieren: kürzere Verschlusszeit.<br><br>Hintergrund unscharf: kleinere Blendenzahl.<br><br>Weniger Bildrauschen: ISO möglichst niedrig halten.<br><br>Stativ: längere Belichtungszeiten möglich.</p></div>
+ <div class="card"><b>🎚️ Belichtungs-Ausgleichsrechner</b><p class="muted">Vergleiche zwei Einstellungen über Blende, Zeit und ISO. Der Rechner zeigt die relative Helligkeitsänderung in Lichtwerten (EV), nicht die tatsächliche Belichtung vor Ort.</p>
+ <label class="muted" for="baseAperture">Ausgangsblende</label><select id="baseAperture"><option>1.8</option><option>2</option><option selected>2.8</option><option>4</option><option>5.6</option><option>8</option><option>11</option><option>16</option></select>
+ <label class="muted" for="newAperture">Neue Blende</label><select id="newAperture"><option>1.8</option><option>2</option><option>2.8</option><option selected>4</option><option>5.6</option><option>8</option><option>11</option><option>16</option></select>
+ <label class="muted" for="baseIso">Ausgangs-ISO</label><select id="baseIso"><option selected>100</option><option>200</option><option>400</option><option>800</option><option>1600</option><option>3200</option></select>
+ <label class="muted" for="newIso">Neue ISO</label><select id="newIso"><option>100</option><option>200</option><option selected>400</option><option>800</option><option>1600</option><option>3200</option></select>
+ <div class="note" id="evResult">Die neue Einstellung ist relativ zur Ausgangseinstellung berechnet.</div></div>
+ <div class="card"><b>🔭 Objektiv-Berater</b><p class="muted">Wähle deinen Einsatzzweck für passende Brennweiten und Objektiv-Eigenschaften.</p>
+ <label class="muted" for="lensUse">Was fotografierst du?</label><select id="lensUse"><option value="portrait">Portraits</option><option value="realestate">Immobilien & Innenräume</option><option value="landscape">Landschaft & Architektur</option><option value="sport">Sport & Action</option><option value="macro">Makro & Details</option><option value="allround">Allround & Reisen</option></select>
+ <div id="lensResult" class="note">Für Portraits sind lichtstarke Brennweiten im Bereich 50–85 mm ein guter Startpunkt.</div></div>
+ <div class="card"><b>⚡ Blitz-Assistent</b><p class="muted">Wähle dein Ziel und erhalte ein einfaches Licht-Setup. Die Werte sind Startpunkte; Blitzgerät, Lichtformer und Raum beeinflussen das Ergebnis.</p>
+ <label class="muted" for="flashGoal">Gewünschter Look</label><select id="flashGoal"><option value="black">Schwarzer Hintergrund / Low-Key</option><option value="soft">Weiches Portraitlicht</option><option value="beauty">Beauty / gleichmäßiges Licht</option><option value="dramatic">Dramatisches Seitenlicht</option><option value="couple">Paar / zwei Personen</option><option value="product">Produkt / Stillleben</option></select>
+ <label class="muted" for="flashModifier">Lichtformer</label><select id="flashModifier"><option>Softbox</option><option>Beauty Dish</option><option>Schirm</option><option>裸er Blitz / Reflektor</option></select>
+ <div id="flashResult" class="note">Low-Key: Motiv mit Abstand zum Hintergrund, Licht seitlich und eng auf das Motiv ausrichten.</div>
+ <p class="muted">α7 III: X-Sync bis 1/250 s mit kompatiblem Blitz. Für kürzere Zeiten HSS verwenden. Bei Funk- oder TTL-Systemen die Kompatibilität prüfen.</p></div>
+ <div class="card"><b>🎬 Video-Grundeinstellung</b><p>Für einen natürlichen Bewegungsablauf: 25 Bilder/s mit 1/50 s Verschlusszeit. Für 50 Bilder/s etwa 1/100 s. Belichtung über Blende, ISO und gegebenenfalls ND-Filter anpassen.</p></div>
+ <div class="card"><b>📚 Mini-Lernakademie: die drei Grundlagen</b>
+ <details><summary><b>Blende</b></summary><p>Kleine Blendenzahl (z. B. f/1.8): mehr Licht und geringere Schärfentiefe. Größere Blendenzahl (z. B. f/8): mehr Schärfentiefe, aber weniger Licht.</p></details>
+ <details><summary><b>Verschlusszeit</b></summary><p>Kurze Zeit friert Bewegung ein, z. B. 1/1000 s beim Sport. Längere Zeit zeigt Bewegungsunschärfe, z. B. Wasser weichzeichnen auf dem Stativ.</p></details>
+ <details><summary><b>ISO</b></summary><p>Niedrige ISO liefert meist die sauberste Bildqualität. Höhere ISO hilft bei wenig Licht, bringt aber mehr Bildrauschen. Lieber eine korrekt belichtete Aufnahme mit etwas höherer ISO als ein stark unterbelichtetes Bild.</p></details>
+ <details><summary><b>RAW oder JPEG?</b></summary><p>RAW bietet mehr Spielraum bei Weißabgleich und Tonwerten in der Nachbearbeitung. JPEG ist direkt nutzbar und benötigt weniger Speicher. Für wichtige Shootings ist RAW oder RAW+JPEG sinnvoll.</p></details>
+ </div>
+ <div class="card"><b>Wichtige Praxisregeln</b><p>Bewegung einfrieren: kürzere Verschlusszeit.<br><br>Hintergrund unscharf: kleinere Blendenzahl und mehr Abstand zwischen Motiv und Hintergrund.<br><br>Weniger Bildrauschen: ISO möglichst niedrig halten, ohne die Aufnahme zu unterbelichten.<br><br>Stativ: längere Belichtungszeiten möglich.</p></div>
 </section>
-<footer>Sony α7 III · Digitaler Fotoassistent · Version 1.0<br>Startwerte sind Richtwerte und müssen an Licht, Objektiv und Motiv angepasst werden.</footer>
+<footer>Sony α7 III · Digitaler Fotoassistent · Version 2.0<br>Startwerte sind Richtwerte und müssen an Licht, Objektiv und Motiv angepasst werden.</footer>
 </main>
 <nav>
 <button class="active" data-page="home"><span>⌂</span>Start</button>
@@ -106,7 +129,40 @@ $('copy').onclick=()=>{let s=scenes.find(x=>x[0]===current);let t=`Sony A7 III �
 const lights=[['🖤 Schwarz / Low-Key','Schwarzer Hintergrund, Motiv weit davon entfernt. Eine Softbox seitlich und nah am Motiv. Streulicht kontrollieren.'],['☀️ Weiches Portrait','Große Softbox leicht oberhalb und seitlich. Reflektor gegenüber für sanfte Schatten.'],['✨ Beauty / High-Key','Helle gleichmäßige Ausleuchtung, Hintergrund separat hell ausleuchten. Hautlichter kontrollieren.'],['🎭 Dramatisches Seitenlicht','Licht seitlich, Schatten bewusst stehen lassen. Optional Aufheller für dosierte Schattenzeichnung.'],['💑 Paar / Gegenlicht','Licht von hinten oder schräg hinten, Gesichter mit Reflektor oder Aufhellblitz ausgleichen.'],['📦 Produkt / Stillleben','Diffusor vor Lichtquelle, weiße und schwarze Karten zur Reflexionskontrolle verwenden.']];
 lights.forEach(([t,d])=>{let b=document.createElement('button');b.className='tile';b.textContent=t;b.onclick=()=>{$('lightResult').innerHTML='';let h=document.createElement('b');h.textContent=t;let p=document.createElement('p');p.textContent=d;$('lightResult').append(h,p)};$('lightGrid').append(b)});
 function explain(){let a=Number($('ap').value),iso=Number($('iso').value);$('toolExplain').textContent=`f/${a} · ${$('sh').value} s · ISO ${iso}. ${a<=2?'Große Öffnung: viel Licht und geringe Schärfentiefe.':a<=8?'Mittlere Blende: vielseitig für viele Motive.':'Kleine Öffnung: mehr Schärfentiefe, aber weniger Licht.'} Höhere ISO hellt auf, erhöht jedoch das Bildrauschen.`}
+
 ['ap','sh','iso'].forEach(id=>$(id).onchange=explain);
+
+const lensAdvice={
+ portrait:'50–85 mm: natürliche Perspektive und angenehme Bildwirkung. Für Ganzkörper/Umgebung auch 35 mm. Achte auf lichtstarke Blende (z. B. f/1.8–f/2.8) und Augen-AF.',
+ realestate:'Vollformat-Weitwinkel etwa 16–24 mm: hilfreich für enge Räume. Möglichst geringe Verzeichnung, Kamera exakt ausrichten und nicht unnötig extrem weitwinklig fotografieren. Ein 16–35-mm-Zoom ist vielseitig.',
+ landscape:'Etwa 16–35 mm für weite Szenen, 24–70 mm als flexibler Allrounder und 70–200 mm für verdichtete Ausschnitte. Gute Randschärfe und kontrollierte Verzeichnung sind hilfreich.',
+ sport:'70–200 mm f/2.8 ist ein klassischer flexibler Startpunkt; bei weiter entfernten Motiven längere Telebrennweite. Lichtstärke hilft bei kurzen Verschlusszeiten. AF-C und Serienaufnahme kombinieren.',
+ macro:'Ein echtes Makroobjektiv mit 1:1-Abbildungsmaßstab (z. B. 90–105 mm) ermöglicht detailreiche Nahaufnahmen. Für mehr Arbeitsabstand längere Makrobrennweite wählen.',
+ allround:'24–70 mm oder 24–105 mm deckt viele Alltagssituationen ab. Für wenig Licht ist ein lichtstarkes Festbrennweitenobjektiv eine gute Ergänzung.'
+};
+function updateLens(){ $('lensResult').textContent=lensAdvice[$('lensUse').value]; }
+$('lensUse').onchange=updateLens; updateLens();
+
+const flashAdvice={
+ black:'Stelle das Model möglichst 2–3 m vor den schwarzen Hintergrund. Positioniere die Softbox seitlich und leicht oberhalb, nah am Model und so ausgerichtet, dass möglichst wenig Licht auf den Hintergrund fällt. Starte mit ISO 100, 1/160 s und f/5.6; Blitzleistung per Testbild einstellen.',
+ soft:'Große Softbox leicht oberhalb der Augen und etwa 30–45° seitlich positionieren. Nah ans Model bringen für weiches Licht. Auf der Gegenseite einen Reflektor nutzen. Starte mit ISO 100, 1/160 s und f/4–5.6.',
+ beauty:'Beauty Dish oder große Softbox nahe und leicht oberhalb der Kameraachse. Reflektor unterhalb des Gesichts kann Schatten aufhellen. Auf gleichmäßige Hautlichter achten. Starte mit ISO 100, 1/160 s und f/5.6.',
+ dramatic:'Licht deutlich seitlich (ca. 60–90°) und etwas oberhalb positionieren. Schatten bewusst erhalten; optional schwarzer Reflektor (Negativfüllung) auf der Schattenseite. Starte mit ISO 100, 1/160 s und f/5.6.',
+ couple:'Große Lichtquelle etwas weiter entfernt und leicht seitlich platzieren, damit beide Personen gleichmäßig ausgeleuchtet werden. Beide Gesichter möglichst auf einer Ebene. Starte mit ISO 100, 1/160 s und f/5.6–8.',
+ product:'Licht durch Diffusor führen und Reflexionen mit weißen/schwarzen Karten steuern. Bei glänzenden Produkten Lichtquelle so verschieben, dass störende Spiegelungen aus dem Blickwinkel wandern. Stativ und ISO 100 nutzen.'
+};
+function updateFlash(){ $('flashResult').textContent=flashAdvice[$('flashGoal').value]+' Lichtformer: '+$('flashModifier').value+'.'; }
+$('flashGoal').onchange=updateFlash; $('flashModifier').onchange=updateFlash; updateFlash();
+
+function updateEV(){
+ const a0=Number($('baseAperture').value), a1=Number($('newAperture').value);
+ const i0=Number($('baseIso').value), i1=Number($('newIso').value);
+ const evA=2*Math.log2(a0/a1), evI=Math.log2(i1/i0), total=evA+evI;
+ const sign=total>0?'+':'';
+ $('evResult').textContent=`Änderung durch Blende: ${evA.toFixed(2)} EV · durch ISO: ${evI.toFixed(2)} EV · zusammen: ${sign}${total.toFixed(2)} EV (bei gleicher Verschlusszeit). Positiv = hellere Aufnahme, negativ = dunklere Aufnahme.`;
+}
+['baseAperture','newAperture','baseIso','newIso'].forEach(id=>$(id).onchange=updateEV); updateEV();
+
 if('serviceWorker'in navigator && location.protocol.startsWith('http'))window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
 </script>
 </body></html>
