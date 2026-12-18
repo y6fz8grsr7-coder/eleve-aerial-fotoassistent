@@ -6,10 +6,10 @@
 <meta name="theme-color" content="#171b23">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Sony Fotoassistent PRO">
+<meta name="apple-mobile-web-app-title" content="ELEVÉ AERIAL">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-192.png">
-<title>Sony a7 III – Fotoassistent PRO</title>
+<title>ELEVÉ AERIAL – Fotoassistent PRO</title>
 <style>
 :root{color-scheme:dark;--bg:#10141b;--panel:#1b2430;--panel2:#263447;--line:#354457;--text:#f2f5fa;--muted:#aab5c4;--accent:#d9b66b;--blue:#8eb8d8;--good:#9cc8a6}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding-bottom:100px}
@@ -23,7 +23,7 @@ button{font:inherit;cursor:pointer}.primary,.secondary,.tabbtn{border:1px solid 
 .result-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.result-head h2{margin:0 0 4px}.muted{color:var(--muted)}.setting-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}.setting{padding:13px;border-radius:14px;background:#111923;border:1px solid #2e3b4c}.setting small{display:block;color:var(--muted);font-size:12px}.setting strong{font-size:18px}.card{margin:12px 0}.card h3{margin:0 0 8px;font-size:17px}.card p{margin:5px 0;color:#d1d9e3}.card ul{margin:8px 0;padding-left:20px;color:#d1d9e3}.notice{border-left:3px solid var(--accent);padding:10px 12px;background:#292719;border-radius:8px;color:#eee2c3;margin-top:12px}
 label{display:block;color:var(--muted);font-size:13px;margin:12px 0 5px}select,input[type=text],input[type=number]{width:100%;padding:12px;border:1px solid var(--line);border-radius:12px;background:#111923;color:var(--text);font:inherit}
 input[type=range]{width:100%;accent-color:var(--accent)}.rangeval{float:right;color:var(--text);font-weight:600}
-.bottom{position:fixed;z-index:5;bottom:0;left:0;right:0;background:#171e29;border-top:1px solid #344154;padding:8px max(8px,env(safe-area-inset-left)) calc(8px + env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(6,1fr);gap:2px}
+.bottom{position:fixed;z-index:5;bottom:0;left:0;right:0;background:#171e29;border-top:1px solid #344154;padding:8px max(8px,env(safe-area-inset-left)) calc(8px + env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(5,1fr);gap:2px}
 .bottom button{border:0;background:transparent;color:var(--muted);padding:7px 2px;border-radius:12px;font-size:12px}.bottom button span{display:block;font-size:20px;margin-bottom:2px}.bottom button.active{background:#34445a;color:white}
 .hidden{display:none!important}.favitem{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}
 hr{border:0;border-top:1px solid var(--line);margin:18px 0}
@@ -31,10 +31,10 @@ hr{border:0;border-top:1px solid var(--line);margin:18px 0}
 </style>
 </head>
 <body>
-<header><div class="kicker">DEIN DIGITALER FOTOCOACH · PRO 2.1</div><h1>SONY α7 III</h1><p>ILCE-7M3 · Vollformat · 24,2 Megapixel</p></header>
+<header><div class="kicker">DEIN ALL-IN-ONE FOTOCOACH · PRO 3.0</div><h1>ELEVÉ AERIAL</h1><p>Sony α7 III · DJI Mavic 4 Pro · Foto, Video & kreative Kombinationen</p></header>
 <main>
 <section id="view-start">
- <div class="hero"><div style="font-size:30px">📸</div><h2>Dein Fotoassistent PRO</h2><p>Wähle deine Fotosituation und erhalte praxistaugliche Startwerte, Fokus-, Licht- und Objektivtipps für deine Sony α7 III.</p></div>
+ <div class="hero"><div style="font-size:30px">📸 🚁</div><h2>Dein ELEVÉ AERIAL Fotoassistent</h2><p>Eine App für deine komplette Foto- und Drohnenarbeit: Sony α7 III, DJI Mavic 4 Pro, Godox-Blitz und kreative Kombinations-Workflows.</p><div class="row" style="margin-top:14px"><span class="pill">SONY α7 III</span><span class="pill">MAVIC 4 PRO</span><span class="pill">GODOX AD200PRO</span></div></div>
  <h2 class="section">Was möchtest du fotografieren?</h2>
  <div class="grid" id="scenarios"></div>
  <div class="card"><h3>⚙️ Dein Setup</h3><p class="muted">Die Empfehlungen sind Startpunkte. Passe sie an Licht, Bewegung und gewünschte Bildwirkung an.</p>
@@ -43,6 +43,47 @@ hr{border:0;border-top:1px solid var(--line);margin:18px 0}
  <label for="experience">Erfahrungslevel</label><select id="experience"><option>Einsteiger</option><option>Fortgeschritten</option><option>Erfahren</option></select></div>
 </section>
 <section id="view-detail" class="hidden"></section>
+<section id="view-drone" class="hidden">
+ <h2 class="section">🚁 DJI Mavic 4 Pro – Drohnenassistent</h2>
+ <div class="card"><h3>Dein Drohnen-Setup</h3><p><b>DJI Mavic 4 Pro</b> · Fernsteuerung DJI RC Pro 2 · ND-Filter ND8, ND16, ND32 und ND64.</p><p class="muted">Die Kamera- und Belichtungsvorschläge sind Startpunkte. Wähle die tatsächlich aktive Kamera in DJI Fly und prüfe Bildausschnitt, Fokus, Histogramm und Warnanzeigen.</p></div>
+ <div class="grid">
+  <button class="tile" onclick="droneRecipe('home')"><span class="emoji">🏠</span><b>Immobilien & Häuser</b><small>Außenansichten, Grundstück, Dach und Umgebung.</small></button>
+  <button class="tile" onclick="droneRecipe('carstill')"><span class="emoji">🚗</span><b>Autos – statisch</b><small>Fahrzeugporträts, Perspektiven und Details.</small></button>
+  <button class="tile" onclick="droneRecipe('car moving')"><span class="emoji">🏎️</span><b>Autos – Bewegung</b><small>Mitzieher und sichere kontrollierte Aufnahmen.</small></button>
+  <button class="tile" onclick="droneRecipe('video')"><span class="emoji">🎬</span><b>Video & Cinematic</b><small>Ruhige Bewegungen, Sequenzen und Belichtung.</small></button>
+  <button class="tile" onclick="droneRecipe('photo')"><span class="emoji">📷</span><b>Luftbild-Fotografie</b><small>RAW, Belichtungsreihe und Bildgestaltung.</small></button>
+  <button class="tile" onclick="droneRecipe('night')"><span class="emoji">🌙</span><b>Dämmerung & Nacht</b><small>Grenzen, sichere Planung und Bildrauschen.</small></button>
+ </div>
+ <div id="droneAdvice" class="card"><h3>Wähle eine Aufnahmesituation</h3><p class="muted">Du erhältst passende Startwerte und Hinweise für deine Mavic 4 Pro.</p></div>
+ <div class="card"><h3>ND-Filter-Rechner</h3><p class="muted">Wähle deinen Filter und gib die Belichtungszeit ohne Filter ein. Der Rechner multipliziert die Zeit mit dem Filterfaktor.</p>
+  <label for="ndBase">Belichtungszeit ohne ND-Filter</label><select id="ndBase"><option value="1/30">1/30 s</option><option value="1/60" selected>1/60 s</option><option value="1/120">1/120 s</option><option value="1/240">1/240 s</option><option value="1/500">1/500 s</option><option value="1/1000">1/1000 s</option><option value="1/2000">1/2000 s</option></select>
+  <label for="ndFilter">ND-Filter</label><select id="ndFilter"><option value="8">ND8 · 3 Blendenstufen</option><option value="16">ND16 · 4 Blendenstufen</option><option value="32">ND32 · 5 Blendenstufen</option><option value="64">ND64 · 6 Blendenstufen</option></select>
+  <div class="setting-grid"><div class="setting"><small>Neue Belichtungszeit</small><strong id="ndResult">1/4 s</strong></div><div class="setting"><small>Verlängerung</small><strong id="ndFactor">8×</strong></div></div>
+ </div>
+ <div class="notice">Fliege nur innerhalb der geltenden EU-/deutschen Regeln und örtlichen Geozonen. Vor jedem Flug Luftrecht, Betreiber-/Pilotpflichten, Versicherung, Wetter, Hindernisse und Menschen am Boden prüfen. Keine Flüge über unbeteiligte Personen oder unkontrollierten Verkehr planen.</div>
+</section>
+<section id="view-creative" class="hidden">
+ <h2 class="section">✨ Kreative Kombinationen</h2>
+ <div class="hero"><div style="font-size:30px">🌌 🚁 📸</div><h2>Eine Idee. Zwei Kamerasysteme.</h2><p>Hier verbinden wir die Sony α7 III mit der DJI Mavic 4 Pro für besondere Bild- und Lichtprojekte.</p></div>
+ <div class="card"><h3>🌠 Drone Light Painting</h3><p><b>Grundidee:</b> Die Sony steht stabil auf einem Stativ und zeichnet eine längere Belichtung auf. Eine geeignete Lichtquelle an der Drohne erzeugt während eines kontrollierten Flugmanövers eine Lichtspur.</p>
+  <div class="setting-grid"><div class="setting"><small>Kamera</small><strong>Sony α7 III</strong></div><div class="setting"><small>Objektiv</small><strong>Samyang 18 mm</strong></div><div class="setting"><small>Modus</small><strong>M · RAW</strong></div><div class="setting"><small>ISO</small><strong>100 als Start</strong></div><div class="setting"><small>Blende</small><strong>f/5.6–f/8 Start</strong></div><div class="setting"><small>Belichtungszeit</small><strong>Testweise 5–15 s</strong></div></div>
+  <p>Fokussiere vorab manuell auf die gewünschte Szene, nutze den 2-Sekunden-Timer und kontrolliere nach jeder Aufnahme die Lichtspur und die Lichter. Passe die Zeit an Flugweg, Umgebungslicht und gewünschte Zeichnung an.</p>
+  <div class="notice">Wichtig: Nur eine für die Drohne geeignete, sicher befestigte und zulässige Lichtlösung verwenden. Keine improvisierten Schnüre, Knicklichter oder losen Anbauten. Zusatzlast und Befestigung können Schwerpunkt, Flugverhalten und Sicherheit beeinflussen. Keine Personen, Straßen oder fremden Grundstücke gefährden; örtliche Regeln und Nachtflugvorgaben prüfen.</div>
+ </div>
+ <div class="card"><h3>🌃 Nachtaufnahme mit Lichtspuren</h3><p>Sony auf Stativ, niedrige ISO und manuelle Belichtung. Die Drohne ist nur dann Teil des Projekts, wenn Flugbedingungen, Sichtbarkeit, Lichtausrüstung und rechtliche Voraussetzungen sicher erfüllt sind. Alternativ lassen sich Lichtspuren auch mit Fahrzeugen oder einer handgeführten Lichtquelle aufnehmen.</p></div>
+ <div class="card"><h3>🏡 Immobilien-Shooting: Boden + Luft</h3><ul><li>Sony: Innenräume, Details, Eingangsbereich und hochwertige Perspektiven.</li><li>Mavic 4 Pro: Grundstück, Dach, Lage und Umgebung.</li><li>Einheitlichen Weißabgleich und konsistente Bildsprache festlegen.</li><li>Aufnahmen anschließend als zusammenhängende Bildserie bearbeiten.</li></ul></div>
+ <div class="card"><h3>🚘 Fahrzeug-Shooting: Boden + Luft</h3><ul><li>Sony: Karosserie, Innenraum, Details und kontrollierte Perspektiven.</li><li>Drohne: statische Übersichtsbilder an einem sicheren, zulässigen Ort.</li><li>Bewegte Fahrzeuge nur in kontrollierter Umgebung und mit ausreichendem Sicherheitsabstand aufnehmen.</li></ul></div>
+</section>
+<section id="view-extras" class="hidden">
+ <h2 class="section">🧰 Weitere Assistenten</h2>
+ <div class="grid">
+  <button class="tile" onclick="switchTab('focus')"><span class="emoji">🎯</span><b>Fokus-Assistent</b><small>AF-S, AF-C, Fokusfelder und Augen-AF.</small></button>
+  <button class="tile" onclick="switchTab('light')"><span class="emoji">☀️</span><b>Licht-Assistent</b><small>Fensterlicht, Sonne, Gegenlicht und Nacht.</small></button>
+  <button class="tile" onclick="switchTab('flash')"><span class="emoji">⚡</span><b>Godox Blitz-Assistent</b><small>AD200Pro, beide Blitzköpfe und XPro-S.</small></button>
+  <button class="tile" onclick="switchTab('fav')"><span class="emoji">⭐</span><b>Favoriten</b><small>Gespeicherte Einstellungen und Notizen.</small></button>
+ </div>
+ <div class="card"><h3>Deine Ausrüstung</h3><p>Sony α7 III · Samyang AF 18mm F2.8 FE · Sony FE 28–70mm F3.5–5.6 OSS · Godox AD200Pro (H200 und H200J) · Godox XPro-S · DJI Mavic 4 Pro · DJI RC Pro 2 · ND8 / ND16 / ND32 / ND64.</p></div>
+</section>
 <section id="view-focus" class="hidden">
  <h2 class="section">🎯 Fokus-Assistent</h2><div class="card"><p>Wähle das Motiv und die Bewegung. Die α7 III bietet unter anderem AF-S, AF-C, Augen-AF und flexible Fokusfelder.</p>
  <label>Motiv</label><select id="focusSubject"><option>Einzelperson / Porträt</option><option>Bewegte Person</option><option>Tier</option><option>Gruppe</option><option>Produkt / Stillleben</option></select>
@@ -84,7 +125,7 @@ hr{border:0;border-top:1px solid var(--line);margin:18px 0}
 </section>
 </main>
 <nav class="bottom">
- <button class="active" data-tab="start"><span>⌂</span>Start</button><button data-tab="focus"><span>◎</span>Fokus</button><button data-tab="light"><span>☼</span>Licht</button><button data-tab="tools"><span>⚙</span>Tools</button><button data-tab="flash"><span>⚡</span>Blitz</button><button data-tab="fav"><span>★</span>Favorit</button>
+ <button class="active" data-tab="start"><span>⌂</span>Sony</button><button data-tab="drone"><span>🚁</span>Drohne</button><button data-tab="creative"><span>✨</span>Kreativ</button><button data-tab="tools"><span>⚙</span>Tools</button><button data-tab="extras"><span>☰</span>Mehr</button>
 </nav>
 <script>
 const data={
@@ -100,9 +141,25 @@ night:{name:"Nachtfotografie",emoji:"🌙",desc:"Stadt, Lichter und Nachtstimmun
 let currentScenario=null;
 const scenariosEl=document.getElementById('scenarios');
 Object.entries(data).forEach(([key,d])=>{let b=document.createElement('button');b.className='tile';b.innerHTML=`<span class="emoji">${d.emoji}</span><b>${d.name}</b><small>${d.desc}</small>`;b.onclick=()=>showScenario(key);scenariosEl.appendChild(b)});
-function switchTab(tab){document.querySelectorAll('main>section').forEach(s=>s.classList.add('hidden'));document.getElementById('view-'+tab).classList.remove('hidden');document.querySelectorAll('.bottom button').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));if(tab==='focus')updateFocus();if(tab==='light')updateLight();if(tab==='tools'){updateDof();updateShutter()}if(tab==='fav')renderFav()}
+function switchTab(tab){document.querySelectorAll('main>section').forEach(s=>s.classList.add('hidden'));document.getElementById('view-'+tab).classList.remove('hidden');document.querySelectorAll('.bottom button').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));if(tab==='focus')updateFocus();if(tab==='light')updateLight();if(tab==='tools'){updateDof();updateShutter()}if(tab==='fav')renderFav();if(tab==='drone')updateND()}
 document.querySelectorAll('.bottom button').forEach(b=>b.onclick=()=>switchTab(b.dataset.tab));
 function showScenario(key){currentScenario=key;const d=data[key],lens=document.getElementById('lens').value;const el=document.getElementById('view-detail');el.innerHTML=`<div class="row"><button class="secondary" onclick="switchTab('start')">← Zurück</button><span class="pill">PRO-Empfehlung</span></div><div class="card"><div class="result-head"><div><h2>${d.emoji} ${d.name}</h2><div class="muted">${d.desc}</div></div><button class="primary" onclick="saveFavorite('${key}')">★ Speichern</button></div><div class="setting-grid"><div class="setting"><small>Aufnahmemodus</small><strong>${d.mode}</strong></div><div class="setting"><small>Blende</small><strong>${d.ap}</strong></div><div class="setting"><small>Verschlusszeit</small><strong>${d.shutter}</strong></div><div class="setting"><small>ISO</small><strong>${d.iso}</strong></div><div class="setting"><small>Weißabgleich</small><strong>${d.wb}</strong></div><div class="setting"><small>Objektiv – dein Setup</small><strong style="font-size:15px">${lens}</strong></div></div></div><div class="card"><h3>🎯 Fokus-Empfehlung</h3><p>${d.focus}</p></div><div class="card"><h3>💡 Licht & Aufbau</h3><p>${d.light}</p></div><div class="card"><h3>🔍 Objektiv-Tipp</h3><p>${d.lens}</p></div><div class="card"><h3>✓ Profi-Tipps</h3><ul>${d.tips.map(t=>`<li>${t}</li>`).join('')}</ul></div><div class="notice">Diese Werte sind sinnvolle Startpunkte – prüfe Belichtung, Histogramm und Schärfe am konkreten Motiv. Die Sony α7 III kann je nach Firmware und Objektiv leicht abweichende Optionen anzeigen.</div>`;document.querySelectorAll('main>section').forEach(s=>s.classList.add('hidden'));el.classList.remove('hidden')}
+
+const droneRecipes={
+home:{title:"Immobilien & Häuser",settings:[["Kamera","Hauptkamera als Allround-Start"],["Format","RAW für Fotos; Video je nach Auftrag"],["ISO","So niedrig wie praktikabel"],["Belichtung","Manuell oder Belichtungssperre"],["Bildgestaltung","Gerade Linien, klare Grundstücksübersicht"]],tips:["Übersichtsbild schräg von vorn und seitlich planen.","Dach, Grundstücksgrenzen und Nachbarschaft nur im zulässigen Rahmen zeigen.","Für Innenräume die Sony nutzen; Drohne für Außenansichten und Lage."]},
+carstill:{title:"Autos – statisch",settings:[["Kamera","Hauptkamera oder Tele je nach Perspektive"],["Format","RAW"],["ISO","Niedrig halten"],["Belichtung","Highlights auf Lack kontrollieren"],["Bildgestaltung","Ruhiger Hintergrund, Räder nicht anschneiden"]],tips:["Nur an einem erlaubten, abgesperrten oder kontrollierten Standort.","Drohne mit Abstand zum Fahrzeug und zu Personen betreiben.","Für Details und Innenraum die Sony verwenden."]},
+'car moving':{title:"Autos – Bewegung",settings:[["Umgebung","Kontrollierte, abgesperrte Strecke"],["Priorität","Sicherheitsabstand und klare Rollenverteilung"],["Belichtung","Kurze Verschlusszeit für scharfe Frames"],["Video","Konstante Bewegung, keine abrupten Richtungswechsel"]],tips:["Nicht im öffentlichen, unkontrollierten Verkehr hinter Fahrzeugen herfliegen.","Keine Flüge über unbeteiligte Personen oder Verkehrsteilnehmer.","Wenn die sichere Trennung nicht gewährleistet ist: Aufnahme nicht durchführen."]},
+video:{title:"Video & Cinematic",settings:[["Bildrate","25 fps als üblicher Start für ruhige Bewegungen"],["Verschlusszeit","Etwa 1/50 s bei 25 fps als 180°-Startregel"],["ISO","So niedrig wie möglich"],["Weißabgleich","Manuell festlegen und konstant halten"],["ND","Bei zu viel Licht passend zur gewünschten Verschlusszeit"]],tips:["Bewegungen langsam und gleichmäßig planen.","Vor dem Start Flugraum, Hindernisse und Rückkehrweg prüfen.","ND-Filter nicht als Ersatz für korrekte Belichtung oder sichere Flugplanung betrachten."]},
+photo:{title:"Luftbild-Fotografie",settings:[["Format","RAW"],["ISO","Niedrig halten"],["Belichtung","Histogramm und Lichterwarnung prüfen"],["Kamera","Weitwinkel für Übersicht, Tele für Details"],["Komposition","Vordergrund, Linien und klare Bildordnung"]],tips:["Mehrere Perspektiven mit unterschiedlicher Höhe und Blickrichtung vergleichen.","Auf Wind, Bewegung und sichere Position achten.","Bei Belichtungsreihen die Szene und Drohne möglichst ruhig halten."]},
+night:{title:"Dämmerung & Nacht",settings:[["Planung","Sichtbarkeit, Wetter und Nachtflugregeln zuerst prüfen"],["ISO","Nur so hoch wie nötig"],["Verschlusszeit","Auf Bewegung und sichere Fluglage abstimmen"],["Licht","Keine Blendung von Menschen, Verkehr oder Luftfahrzeugen"]],tips:["Nachtbetrieb nur, wenn alle gesetzlichen und betrieblichen Voraussetzungen erfüllt sind.","Lichtquellen und Hindernisse vorab beurteilen.","Für lange kreative Belichtungen ist die Sony am Stativ oft die bessere Wahl."]}
+};
+function droneRecipe(key){const d=droneRecipes[key];document.getElementById('droneAdvice').innerHTML=`<h3>${d.title}</h3><div class="setting-grid">${d.settings.map(x=>`<div class="setting"><small>${x[0]}</small><strong style="font-size:15px">${x[1]}</strong></div>`).join('')}</div><ul>${d.tips.map(x=>`<li>${x}</li>`).join('')}</ul>`}
+function parseShutter(v){const p=v.split('/');return p.length===2?Number(p[1])?1/Number(p[1]):Number(p[0]):Number(v)}
+function formatShutter(t){if(t>=1)return `${Number(t.toFixed(2))} s`;const den=Math.round(1/t);return `1/${den} s`}
+function updateND(){const base=parseShutter(document.getElementById('ndBase').value),factor=Number(document.getElementById('ndFilter').value);document.getElementById('ndResult').textContent=formatShutter(base*factor);document.getElementById('ndFactor').textContent=`${factor}×`}
+document.getElementById('ndBase').addEventListener('change',updateND);
+document.getElementById('ndFilter').addEventListener('change',updateND);
+
 function updateFocus(){let s=document.getElementById('focusSubject').value,m=document.getElementById('movement').value;let mode=m==='Ruhig / statisch'?'AF-S': 'AF-C';let area=s==='Gruppe'?'Zone oder Wide mit Gesichts-/Augenerkennung':s==='Produkt / Stillleben'?'Flexible Spot (S/M)':'Tracking: Flexible Spot oder Zone';document.getElementById('focusAdvice').innerHTML=`<h3>${mode} als Startpunkt</h3><p><b>Fokusfeld:</b> ${area}</p><p><b>Erkennung:</b> Bei Personen Augen-AF aktivieren. Die α7 III bietet Augen-AF für Menschen. Für Tiere nutze AF-C und ein passendes Fokusfeld/Tracking; eine moderne Tieraugen-Erkennung wie bei neueren Sony-Modellen ist nicht vorhanden.</p><p><b>Praxis:</b> Fokus auf das kamera-nähere Auge legen und eine kurze Bildserie aufnehmen.</p>`}
 function updateLight(){let v=document.getElementById('lightScene').value;let map={'Weiches Tageslicht / Fenster':'A-Modus · f/2–f/4 bei Porträt · Auto-ISO mit Mindestzeit 1/160 s. Model seitlich zum Fenster stellen und Schattenseite aufhellen.','Harte Sonne':'A-Modus · f/5.6–f/8 · ISO 100. Schatten suchen oder Diffusor/Reflektor nutzen; Spitzlichter im Gesicht vermeiden.','Dunkler Innenraum':'Lichtstarke Blende öffnen · Auto-ISO begrenzen, z. B. 3200 · Mindestzeit passend zur Bewegung. Stativ oder zusätzliches Licht erwägen.','Studio mit Blitz':'M-Modus · ISO 100 · 1/160 s als Start · f/5.6. Blitzleistung und Lichtformer steuern die Helligkeit des Models; Testaufnahme machen.','Gegenlicht / Sonnenuntergang':'A-Modus · Belichtung auf Gesicht messen und ggf. +0,3 bis +1 EV korrigieren. Gegenlichtblende nutzen; Reflektor oder Aufhellblitz einsetzen.','Nacht / Stadtlichter':'M-Modus und Stativ · ISO 100–800 · Blende passend zur Schärfentiefe · Zeit nach Histogramm. Weißabgleich ggf. manuell setzen.'};document.getElementById('lightAdvice').innerHTML=`<h3>${v}</h3><p>${map[v]}</p>`}
 function updateDof(){let v=document.getElementById('dofScene').value;let map={'Einzelporträt mit unscharfem Hintergrund':'f/1.8–f/2.8, Abstand zum Hintergrund vergrößern. Bei sehr geringer Schärfentiefe exakt auf das Auge fokussieren.','Gruppenporträt':'f/4–f/8; Personen möglichst auf einer Schärfeebene aufstellen.','Landschaft mit viel Schärfe':'f/8–f/11; auf passende Distanz fokussieren und bei Bedarf Stativ verwenden.','Produktfotografie':'f/5.6–f/11 je nach gewünschter Detailtiefe; Kamera stabilisieren und Fokus kontrollieren.'};document.getElementById('dofAdvice').textContent=map[v]}

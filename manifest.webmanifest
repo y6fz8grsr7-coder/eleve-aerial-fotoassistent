@@ -1,6 +1,6 @@
 {
-  "name": "Sony a7 III Fotoassistent PRO",
-  "short_name": "Sony Foto PRO",
+  "name": "ELEVÉ AERIAL Fotoassistent PRO",
+  "short_name": "ELEVÉ AERIAL",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -17,5 +17,6 @@
       "sizes": "512x512",
       "type": "image/png"
     }
-  ]
+  ],
+  "description": "All-in-One Foto- und Drohnenassistent für Sony α7 III und DJI Mavic 4 Pro."
 }
