@@ -1,8 +1,11 @@
-ELEVÉ AERIAL PRO 3.7 – Posing-Karten ohne Bildplatzhalter
+ELEVÉ AERIAL – Fotoassistent PRO 3.8
 
-Die einzelnen Posing-Karten enthalten nur Pose, Model-Anweisung und Fotografen-Tipp. Bild-/Zeichnungs-Platzhalter sind entfernt.
-Die eingebettete PDF-Vorschau ist entfernt, damit kein 404-Feld in der App erscheint. Das PoseBook bleibt über den separaten Öffnen-Link erreichbar.
-PDF liegt direkt neben index.html und wird relativ über ./PoseBook_Digital.pdf geöffnet.
-Service-Worker-Cache: v37.
+Erweitert um die Foto Academy PRO mit eigenständig formulierten Lernmodulen für Streetfotografie: Bildgestaltung, Licht/Schatten, Spiegelungen, Schwarz-Weiß/Farbe, Peoplefotografie, Location Scouting, Nachtfotografie und interaktive Foto-Challenge. Der vorhandene Posing Coach bleibt enthalten.
 
-Installation: Alle Dateien aus diesem ZIP ins Hauptverzeichnis des GitHub-Repositorys hochladen und vorhandene Dateien ersetzen. PoseBook_Digital.pdf muss ebenfalls dort liegen. Commit changes und Pages-Deployment abwarten.
+Installation: Alle Dateien aus diesem ZIP in das Hauptverzeichnis des GitHub-Repositorys hochladen und vorhandene Dateien ersetzen. Commit changes. GitHub Pages Deployment abwarten.
+
+Hinweis: Der vorhandene PoseBook-Link verweist auf ./PoseBook_Digital.pdf. Diese PDF war nicht in der bereitgestellten Repository-ZIP enthalten und muss separat ins Repository-Hauptverzeichnis hochgeladen werden, wenn der Link genutzt werden soll.
+
+
+POSEBOOK INTEGRIERT – PRO 3.9
+Das vollständige PoseBook (162 Seiten) ist jetzt als PoseBook_Digital.pdf direkt im App-Paket enthalten. Im Bereich „Posen“ kannst du es über „PoseBook öffnen“ direkt aufrufen. Die PDF wird beim ersten Öffnen geladen und anschließend vom Service Worker im Cache gespeichert.
