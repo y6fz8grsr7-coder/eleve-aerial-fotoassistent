@@ -1,11 +1,11 @@
-ELEVÉ AERIAL – Fotoassistent PRO 3.8
+ELEVÉ AERIAL – FOTOASSISTENT PRO 4.1
 
-Erweitert um die Foto Academy PRO mit eigenständig formulierten Lernmodulen für Streetfotografie: Bildgestaltung, Licht/Schatten, Spiegelungen, Schwarz-Weiß/Farbe, Peoplefotografie, Location Scouting, Nachtfotografie und interaktive Foto-Challenge. Der vorhandene Posing Coach bleibt enthalten.
+In dieser Version wurde der komplette Posen-Bereich entfernt: Posing Coach, Pose-Karten und der integrierte PoseBook-PDF-Link. Die übrigen Bereiche der App bleiben erhalten.
 
-Installation: Alle Dateien aus diesem ZIP in das Hauptverzeichnis des GitHub-Repositorys hochladen und vorhandene Dateien ersetzen. Commit changes. GitHub Pages Deployment abwarten.
+UPDATE ÜBER GITHUB PAGES
+1. ZIP entpacken.
+2. Die enthaltenen Dateien im Repository-Hauptverzeichnis hochladen und vorhandene gleichnamige Dateien überschreiben.
+3. Änderungen mit Commit changes speichern.
+4. Nach Abschluss der GitHub-Pages-Bereitstellung die App neu laden.
 
-Hinweis: Der vorhandene PoseBook-Link verweist auf ./PoseBook_Digital.pdf. Diese PDF war nicht in der bereitgestellten Repository-ZIP enthalten und muss separat ins Repository-Hauptverzeichnis hochgeladen werden, wenn der Link genutzt werden soll.
-
-
-POSEBOOK INTEGRIERT – PRO 3.9
-Das vollständige PoseBook (162 Seiten) ist jetzt als PoseBook_Digital.pdf direkt im App-Paket enthalten. Im Bereich „Posen“ kannst du es über „PoseBook öffnen“ direkt aufrufen. Die PDF wird beim ersten Öffnen geladen und anschließend vom Service Worker im Cache gespeichert.
+Andere Dateien im Repository, die nicht in diesem ZIP enthalten sind, bitte nicht löschen.

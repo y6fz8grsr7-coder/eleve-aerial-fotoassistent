@@ -25,9 +25,6 @@ label{display:block;color:var(--muted);font-size:13px;margin:12px 0 5px}select,i
 input[type=range]{width:100%;accent-color:var(--accent)}.rangeval{float:right;color:var(--text);font-weight:600}
 .bottom{position:fixed;z-index:5;bottom:0;left:0;right:0;background:#171e29;border-top:1px solid #344154;padding:8px max(8px,env(safe-area-inset-left)) calc(8px + env(safe-area-inset-bottom));display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
 .bottom button{flex:1 0 58px;border:0;background:transparent;color:var(--muted);padding:7px 2px;border-radius:12px;font-size:12px}.bottom button span{display:block;font-size:20px;margin-bottom:2px}.bottom button.active{background:#34445a;color:white}
-/* Pose-Karten: fehlerhafte Kohlezeichnungs-/Bildplatzhalter vollständig ausblenden */
-.pose-card img,.pose-card picture,.pose-card figure,.pose-card canvas,.pose-card svg,.pose-card video,.pose-card iframe,.pose-card [class*="image"],.pose-card [class*="Image"],.pose-card [class*="illustration"],.pose-card [class*="Illustration"],.pose-card [class*="visual"],.pose-card [class*="Visual"]{display:none!important}
-.pose-card{background:var(--panel)}
 .hidden{display:none!important}.favitem{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}
 hr{border:0;border-top:1px solid var(--line);margin:18px 0}
 @media(min-width:650px){main{padding:26px}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.tile{min-height:155px}}
@@ -127,44 +124,12 @@ hr{border:0;border-top:1px solid var(--line);margin:18px 0}
  <h2 class="section">⭐ Favoriten & gespeicherte Einstellungen</h2><div class="card"><p class="muted">Speichere deine häufig verwendeten Setups direkt auf diesem Gerät.</p><div id="favorites"></div><button class="secondary" id="clearFav" style="margin-top:12px">Alle Favoriten löschen</button></div>
 </section>
 
-<section id="view-poses" class="hidden">
- <h2 class="section">📸 Posing Coach – Model & Shooting Guide</h2>
- <div class="hero"><div style="font-size:30px">🧍‍♀️ 🧍‍♂️ ✨</div><h2>Zeig deinem Model die Pose</h2><p>Pose auswählen, Beispielbeschreibung lesen und die Anweisung direkt beim Shooting verwenden. Kleine Bewegungen wirken oft natürlicher als starres Posieren.</p></div>
- <div class="card">
-  <label for="poseCategory">Shooting-Art</label>
-  <select id="poseCategory">
-   <option value="all">Alle Posen anzeigen</option>
-   <option value="portrait">Portrait & Beauty</option>
-   <option value="men">Männerportraits</option>
-   <option value="fashion">Fashion & Editorial</option>
-   <option value="full">Ganzkörper & Sitzposen</option>
-   <option value="couple">Paare & Hochzeit</option>
-   <option value="maternity">Babybauch</option>
-   <option value="boudoir">Boudoir & sinnliche Portraits</option>
-   <option value="family">Familie & Gruppen</option>
-  </select>
-  <label for="poseSearch">Pose suchen</label>
-  <input id="poseSearch" type="text" placeholder="z. B. Hände, seitlich, sitzend …">
- </div>
- <div id="poseList"></div>
- <div class="card" style="margin:16px 0;border:1px solid rgba(217,182,107,.55)">
-  <div class="row" style="align-items:center;gap:12px">
-   <div style="font-size:34px">📖</div>
-   <div style="flex:1;min-width:0">
-    <h3 style="margin:0 0 4px">ELEVÉ AERIAL – PoseBook</h3>
-    <p class="muted" style="margin:0">Das digitale Posing-eBook mit bebilderten Beispielen und Anregungen für deine Shootings.</p>
-   </div>
-  </div>
-  <a class="button" href="./PoseBook_Digital.pdf" target="_blank" rel="noopener" style="display:block;text-align:center;margin-top:14px;text-decoration:none">📖 PoseBook öffnen (162 Seiten)</a>
- </div>
 
- <div class="notice">Tipp für die Kommunikation: Zeige die Pose zuerst selbst oder beschreibe immer nur eine kleine Veränderung auf einmal. Frage nach dem Wohlbefinden und respektiere persönliche Grenzen. Berührungen oder körperliche Korrekturen nur nach ausdrücklicher Zustimmung.</div>
-</section>
 
 
 <section id="view-academy" class="hidden">
  <h2 class="section">🎓 ELEVÉ AERIAL – Foto Academy PRO</h2>
- <div class="hero"><div style="font-size:30px">📸 ✨</div><h2>Wissen. Üben. Besser fotografieren.</h2><p>Dein Lernbereich für Streetfotografie, Bildgestaltung, praktische Übungen und respektvolle Peoplefotografie. Dein Posing Coach bleibt als eigener Bereich erhalten.</p></div>
+ <div class="hero"><div style="font-size:30px">📸 ✨</div><h2>Wissen. Üben. Besser fotografieren.</h2><p>Dein Lernbereich für Streetfotografie, Bildgestaltung, praktische Übungen und respektvolle Peoplefotografie. </p></div>
  <div class="card"><h3>🏙️ Streetfotografie – Grundlagen</h3><p>Streetfotografie erzählt kleine Geschichten aus dem öffentlichen Alltag. Menschen können im Mittelpunkt stehen, aber auch Architektur, Licht, Schatten, Spiegelungen, Farben und Spuren des Lebens tragen ein Bild.</p><p><b>Aufgabe:</b> Beobachte eine Szene zunächst ohne Kamera. Suche einen klaren Bildgedanken und warte, bis Formen, Licht und ein passender Moment zusammenkommen.</p></div>
  <div class="card"><h3>📐 Bildgestaltung & Komposition</h3><ul><li><b>Drittelregel:</b> Platziere Motiv oder Horizont bewusst auf gedachten Drittellinien.</li><li><b>Symmetrie und Mittelachse:</b> Nutze Fassaden, Durchgänge und Treppen für klare grafische Bilder.</li><li><b>Linienführung:</b> Straßenkanten, Geländer und Schatten führen den Blick.</li><li><b>Negativraum:</b> Freie Flächen geben dem Motiv Ruhe und Gewicht.</li><li><b>Rahmen im Rahmen:</b> Fotografiere durch Fenster, Türen oder Bögen.</li><li><b>Vordergrund und Ebenen:</b> Baue Tiefe aus Vordergrund, Hauptmotiv und Hintergrund auf.</li></ul></div>
  <div class="card"><h3>🌗 Licht, Schatten & Spiegelungen</h3><p>Suche hartes Seitenlicht für grafische Schatten, weiches Licht für ruhige Szenen und Gegenlicht für Silhouetten. Spiegelungen in Schaufenstern, Pfützen und Glas können Realität und Reflexion zu einer Komposition verbinden. Kontrolliere dabei den Hintergrund und störende Reflexe.</p><p><b>Übung:</b> Fotografiere dasselbe Motiv einmal direkt und einmal nur als Spiegelung. Vergleiche, welche Version die stärkere Geschichte erzählt.</p></div>
@@ -178,42 +143,9 @@ hr{border:0;border-top:1px solid var(--line);margin:18px 0}
 </section>
 </main>
 <nav class="bottom">
- <button class="active" data-tab="start"><span>⌂</span>Sony</button><button data-tab="drone"><span>🚁</span>Drohne</button><button data-tab="creative"><span>✨</span>Kreativ</button><button data-tab="poses"><span>🧍</span>Posen</button><button data-tab="academy"><span>🎓</span>Academy</button><button data-tab="tools"><span>⚙</span>Tools</button><button data-tab="extras"><span>☰</span>Mehr</button>
+ <button class="active" data-tab="start"><span>⌂</span>Sony</button><button data-tab="drone"><span>🚁</span>Drohne</button><button data-tab="creative"><span>✨</span>Kreativ</button><button data-tab="academy"><span>🎓</span>Academy</button><button data-tab="tools"><span>⚙</span>Tools</button><button data-tab="extras"><span>☰</span>Mehr</button>
 </nav>
 <script>
-
-const poseLibrary=[
-{c:"portrait",t:"Dreiviertel-Portrait",d:"Körper leicht vom Objektiv wegdrehen, Gesicht sanft zur Kamera zurückführen. Gewicht auf das hintere Bein verlagern und Schultern entspannen.",s:"„Dreh deinen Oberkörper ein kleines Stück weg von mir. Jetzt schau mit dem Gesicht wieder zu mir – ganz entspannt.“",p:"Augen auf die Kamera fokussieren; etwas Platz in Blickrichtung lassen."},
-{c:"portrait",t:"Blick über die Schulter",d:"Model steht leicht seitlich und dreht nur Kopf und oberen Schulterbereich zur Kamera. Kinn minimal nach vorn und leicht nach unten.",s:"„Schau erst an mir vorbei. Dreh jetzt langsam den Kopf zu mir und halte den Blick kurz.“",p:"Serienaufnahme während der langsamen Bewegung machen."},
-{c:"portrait",t:"Hände am Gesicht",d:"Finger locker an Schläfe oder Kiefer legen, ohne das Gesicht zu drücken. Handgelenke weich halten und Finger leicht voneinander lösen.",s:"„Leg deine Hand ganz locker an die Seite deines Gesichts – ohne Druck. Lass die Finger weich.“",p:"Auf abgespreizte oder verkrampfte Finger achten."},
-{c:"portrait",t:"Natürliches Lachen",d:"Model kurz aus der Pose lösen, Blick seitlich richten und in Bewegung sprechen lassen. Den Moment direkt vor und nach dem Lachen fotografieren.",s:"„Schau kurz weg, atme durch und komm mit deinem Blick wieder zu mir.“",p:"Nicht dauerhaft „Lächeln!“ sagen; echte Reaktionen entstehen in Pausen."},
-{c:"men",t:"Locker verschränkte Arme",d:"Arme locker verschränken, Schultern tief lassen und Gewicht auf ein Bein verlagern. Kopf leicht zur Kamera drehen.",s:"„Verschränk die Arme ganz locker. Lass die Schultern unten und stell dich bequem hin.“",p:"Zwischen Armen und Oberkörper etwas Luft lassen."},
-{c:"men",t:"Hände in den Taschen",d:"Daumen oder Hände locker in die Hosentaschen, Ellbogen nicht fest anpressen. Ein Bein leicht nach vorn stellen.",s:"„Steck die Hände locker in die Taschen und verlagere dein Gewicht auf ein Bein.“",p:"Auf natürliche Haltung und entspannte Hände achten."},
-{c:"men",t:"Sitzend nach vorn",d:"Auf einer Sitzkante sitzen, Oberkörper leicht nach vorn neigen, Unterarme locker auf den Oberschenkeln ablegen.",s:"„Rutsch ein kleines Stück nach vorn und lehn dich entspannt zu mir.“",p:"Rücken nicht übertrieben krümmen; Kinn leicht nach vorn."},
-{c:"fashion",t:"Dynamischer Schritt",d:"Während eines langsamen Schritts fotografieren. Arme locker mitschwingen lassen, Blick geradeaus oder seitlich.",s:"„Geh langsam auf mich zu. Nicht stehen bleiben – ich fotografiere die Bewegung.“",p:"Kurze Serien nutzen und auf flatternde Kleidung achten."},
-{c:"fashion",t:"Gewichtsverlagerung",d:"Gewicht auf ein Bein legen, das freie Knie leicht beugen. Eine Schulter minimal höher als die andere halten.",s:"„Verlagere dein Gewicht auf das hintere Bein. Lass das andere Knie ganz locker.“",p:"Eine natürliche S-Linie statt übertriebener Verdrehung suchen."},
-{c:"fashion",t:"Blick aus dem Bild",d:"Körper zur Kamera, Gesicht und Augen bewusst aus dem Bildraum richten. Ausdruck ruhig und klar halten.",s:"„Bleib mit dem Körper hier, aber richte deinen Blick weit aus dem Bild hinaus.“",p:"Blickrichtung und Bildraum bewusst komponieren."},
-{c:"full",t:"Stehend mit gekreuztem Fuß",d:"Ein Fuß leicht vor den anderen setzen, Beine locker kreuzen und Gewicht auf das hintere Bein verlagern.",s:"„Setz einen Fuß locker vor den anderen und lass die Hüfte ganz natürlich stehen.“",p:"Füße nicht exakt auf einer Linie ausrichten, wenn Balance fehlt."},
-{c:"full",t:"Sitzend seitlich",d:"Seitlich auf einen Stuhl oder eine Bank setzen, Oberkörper leicht zur Kamera drehen und Hände locker auf dem Oberschenkel ablegen.",s:"„Setz dich seitlich hin und dreh deinen Oberkörper ein wenig zu mir.“",p:"Auf eine bequeme Sitzposition und saubere Handhaltung achten."},
-{c:"full",t:"Am Boden sitzend",d:"Seitlich am Boden sitzen, ein Knie leicht anwinkeln und den anderen Fuß entspannt ablegen. Mit einer Hand locker abstützen.",s:"„Such dir eine bequeme Position. Winkel ein Knie an und stütz dich ganz locker ab.“",p:"Kamerahöhe variieren; Model nicht in unbequeme Positionen zwingen."},
-{c:"couple",t:"Stirn an Stirn",d:"Paar steht dicht voreinander, Stirnen berühren sich sanft oder bleiben knapp getrennt. Augen schließen oder einander ansehen.",s:"„Kommt langsam näher. Schaut euch an und bleibt einen Moment ganz ruhig.“",p:"Intimen Moment nicht überinszenieren; kleine Bewegungen zulassen."},
-{c:"couple",t:"Gehen und erzählen",d:"Paar geht Hand in Hand langsam nebeneinander. Sie schauen sich an, sprechen oder lachen, statt in die Kamera zu posieren.",s:"„Geht langsam weiter und erzählt euch etwas. Schaut euch zwischendurch an.“",p:"Mehrere Durchgänge mit unterschiedlichen Blickrichtungen aufnehmen."},
-{c:"couple",t:"Umarmung von hinten",d:"Eine Person umarmt die andere locker von hinten. Hände liegen entspannt an Taille oder Armen, beide können zur Kamera oder zueinander schauen.",s:"„Stell dich hinter deinen Partner und umarme ihn ganz locker. Macht es euch bequem.“",p:"Auf natürliche Armpositionen achten und Hände sichtbar platzieren."},
-{c:"maternity",t:"Hände am Bauch",d:"Eine oder beide Hände sanft auf den Babybauch legen. Körper leicht seitlich drehen, Blick zum Bauch oder zur Kamera.",s:"„Leg deine Hände ganz sanft auf den Bauch. Schau einmal zu deinem Bauch und dann zu mir.“",p:"Komfort und körperliches Wohlbefinden haben Vorrang; Pausen anbieten."},
-{c:"maternity",t:"Seitliches Silhouette-Portrait",d:"Seitlich zum Licht stehen, Haltung aufrichten und Hände locker am Bauch platzieren. Hintergrund ruhig halten.",s:"„Dreh dich langsam ins Seitenprofil und richte dich bequem auf. Die Hände bleiben sanft am Bauch.“",p:"Gegenlicht vorsichtig dosieren und Kontur sauber vom Hintergrund trennen."},
-{c:"maternity",t:"Sitzend mit Blick nach unten",d:"Bequem auf einer Bank oder einem Stuhl sitzen, Hände auf dem Bauch und Blick ruhig nach unten richten.",s:"„Mach es dir bequem, leg die Hände auf den Bauch und schau einen Moment nach unten.“",p:"Sitzposition regelmäßig wechseln; keine belastende Haltung verlangen."},
-{c:"boudoir",t:"Fensterlicht im Profil",d:"Model steht oder sitzt seitlich zum Fenster. Blick sanft aus dem Fenster, Schultern entspannt und Hände locker.",s:"„Dreh dich zum Fenster und schau hinaus. Lass deine Schultern sinken und atme ruhig.“",p:"Mit Licht und Schatten arbeiten; Posing vorher gemeinsam abstimmen."},
-{c:"boudoir",t:"Liegendes Portrait",d:"Bequeme Seitenlage auf einer weichen Unterlage, Kopf auf dem Arm oder Kissen abstützen. Gesicht zum Licht drehen.",s:"„Leg dich bequem auf die Seite und dreh dein Gesicht ein wenig zum Licht.“",p:"Nur komfortable, vorher abgesprochene Posen; Decke oder Bademantel griffbereit halten."},
-{c:"boudoir",t:"Silhouette mit Tuch",d:"Mit einem Tuch oder Kleidungsstück eine elegante Kontur gestalten. Körper leicht seitlich zum Licht positionieren.",s:"„Nimm das Tuch so, wie es sich für dich angenehm anfühlt. Wir probieren eine ruhige Silhouette.“",p:"Grenzen, Bildauswahl und Freigabe vorab klar besprechen; keine Überraschungsaufnahmen."},
-{c:"family",t:"Eng zusammenrücken",d:"Familie steht oder sitzt nah beieinander, Schultern leicht zueinander drehen und Blick abwechselnd zur Kamera und zueinander richten.",s:"„Rückt ein kleines Stück näher zusammen. Schaut erst zu mir und dann zueinander.“",p:"Auf Augenhöhe mit Kindern fotografieren und kurze Pausen einplanen."},
-{c:"family",t:"Gemeinsam in Bewegung",d:"Familie geht Hand in Hand oder spielt miteinander. Blickkontakt und Interaktion statt starrer Reihenaufstellung.",s:"„Geht gemeinsam auf mich zu und schaut euch dabei an. Macht es so, wie ihr euch wohlfühlt.“",p:"Kurze Serien aufnehmen; Umgebung und Sicherheit im Blick behalten."},
-{c:"family",t:"Generationen-Portrait",d:"Personen in unterschiedlichen Höhen gruppieren, etwa sitzend und stehend. Köpfe leicht zueinander ausrichten.",s:"„Stellt euch so zusammen, dass ihr euch leicht zueinander dreht. Lasst etwas Nähe entstehen.“",p:"Alle Gesichter sichtbar halten und auf gleichmäßige Schärfe achten."}
-];
-const poseNames={portrait:"Portrait & Beauty",men:"Männerportraits",fashion:"Fashion & Editorial",full:"Ganzkörper & Sitzposen",couple:"Paare & Hochzeit",maternity:"Babybauch",boudoir:"Boudoir & sinnliche Portraits",family:"Familie & Gruppen"};
-function renderPoses(){const cat=document.getElementById('poseCategory')?.value||'all',q=(document.getElementById('poseSearch')?.value||'').toLowerCase();const list=poseLibrary.filter(x=>(cat==='all'||x.c===cat)&&[x.t,x.d,x.s,x.p].join(' ').toLowerCase().includes(q));document.getElementById('poseList').innerHTML=list.length?list.map((x,i)=>`<div class="card pose-card"><div class="row" style="justify-content:space-between"><span class="pill">${poseNames[x.c]}</span><span class="muted">${i+1} / ${list.length}</span></div><h3 style="margin-top:10px">${x.t}</h3><p><b>Pose:</b> ${x.d}</p><p><b>So kannst du es sagen:</b> „${x.s}“</p><p><b>Fotografen-Tipp:</b> ${x.p}</p><button class="secondary" onclick="copyPose('${x.t.replace(/'/g,"\\'")}')">Anweisung kopieren</button></div>`).join(''):'<div class="card"><p>Keine passende Pose gefunden.</p></div>'}
-function copyPose(title){const x=poseLibrary.find(p=>p.t===title);if(x){const s=`${x.t}\nPose: ${x.d}\nAnweisung: ${x.s}\nFotografen-Tipp: ${x.p}`;if(navigator.clipboard?.writeText)navigator.clipboard.writeText(s).then(()=>alert('Posen-Anweisung kopiert.')).catch(()=>alert(s));else alert(s)}}
-document.getElementById('poseCategory').addEventListener('change',renderPoses);
-document.getElementById('poseSearch').addEventListener('input',renderPoses);
 
 const data={
 portrait:{name:"Porträt",emoji:"👤",desc:"Einzelporträt mit weichem Hintergrund",mode:"A (Blendenvorwahl)",ap:"f/1.8–f/2.8",shutter:"mind. 1/160 s",iso:"100–800 (Auto-ISO möglich)",wb:"Tageslicht oder AWB",focus:"AF-S bei ruhigem Model, Augen-AF aktivieren; flexibler Spot oder Gesichtserkennung.",light:"Fensterlicht oder große Softbox leicht seitlich; Reflektor auf der Schattenseite.",lens:"85 mm für klassische Porträts; 50 mm für mehr Umgebung.",tips:["Auge auf der kamera-näheren Seite priorisieren.","Bei sehr offener Blende exakt auf das Auge fokussieren.","Für beide Augen scharf: etwas abblenden, z. B. f/2.8–f/4."]},
@@ -240,7 +172,7 @@ night:"Finde eine Szene mit unterschiedlichen Lichtquellen. Kontrolliere Weißab
 };
 document.getElementById('streetChallengeBtn').addEventListener('click',()=>{document.getElementById('streetChallengeResult').textContent=streetChallenges[document.getElementById('streetChallenge').value]});
 
-function switchTab(tab){document.querySelectorAll('main>section').forEach(s=>s.classList.add('hidden'));document.getElementById('view-'+tab).classList.remove('hidden');document.querySelectorAll('.bottom button').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));if(tab==='focus')updateFocus();if(tab==='light')updateLight();if(tab==='tools'){updateDof();updateShutter()}if(tab==='fav')renderFav();if(tab==='drone')updateND();if(tab==='poses')renderPoses()}
+function switchTab(tab){document.querySelectorAll('main>section').forEach(s=>s.classList.add('hidden'));document.getElementById('view-'+tab).classList.remove('hidden');document.querySelectorAll('.bottom button').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));if(tab==='focus')updateFocus();if(tab==='light')updateLight();if(tab==='tools'){updateDof();updateShutter()}if(tab==='fav')renderFav();if(tab==='drone')updateND();}
 document.querySelectorAll('.bottom button').forEach(b=>b.onclick=()=>switchTab(b.dataset.tab));
 function showScenario(key){currentScenario=key;const d=data[key],lens=document.getElementById('lens').value;const el=document.getElementById('view-detail');el.innerHTML=`<div class="row"><button class="secondary" onclick="switchTab('start')">← Zurück</button><span class="pill">PRO-Empfehlung</span></div><div class="card"><div class="result-head"><div><h2>${d.emoji} ${d.name}</h2><div class="muted">${d.desc}</div></div><button class="primary" onclick="saveFavorite('${key}')">★ Speichern</button></div><div class="setting-grid"><div class="setting"><small>Aufnahmemodus</small><strong>${d.mode}</strong></div><div class="setting"><small>Blende</small><strong>${d.ap}</strong></div><div class="setting"><small>Verschlusszeit</small><strong>${d.shutter}</strong></div><div class="setting"><small>ISO</small><strong>${d.iso}</strong></div><div class="setting"><small>Weißabgleich</small><strong>${d.wb}</strong></div><div class="setting"><small>Objektiv – dein Setup</small><strong style="font-size:15px">${lens}</strong></div></div></div><div class="card"><h3>🎯 Fokus-Empfehlung</h3><p>${d.focus}</p></div><div class="card"><h3>💡 Licht & Aufbau</h3><p>${d.light}</p></div><div class="card"><h3>🔍 Objektiv-Tipp</h3><p>${d.lens}</p></div><div class="card"><h3>✓ Profi-Tipps</h3><ul>${d.tips.map(t=>`<li>${t}</li>`).join('')}</ul></div><div class="notice">Diese Werte sind sinnvolle Startpunkte – prüfe Belichtung, Histogramm und Schärfe am konkreten Motiv. Die Sony α7 III kann je nach Firmware und Objektiv leicht abweichende Optionen anzeigen.</div>`;document.querySelectorAll('main>section').forEach(s=>s.classList.add('hidden'));el.classList.remove('hidden')}
 
