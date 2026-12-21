@@ -1,15 +1,8 @@
-ELEVÉ AERIAL Fotoassistent PRO 3.5 – PoseBook ohne Zeichnungen
+ELEVÉ AERIAL PRO 3.7 – Posing-Karten ohne Bildplatzhalter
 
-Diese Version ist an die aktuelle GitHub-Struktur angepasst:
-- PoseBook_Digital.pdf liegt direkt im Hauptverzeichnis neben index.html.
-- Die App öffnet das PDF über ./PoseBook_Digital.pdf.
-- Separate Kohlezeichnungen und der Ordner "poses" sind entfernt.
+Die einzelnen Posing-Karten enthalten nur Pose, Model-Anweisung und Fotografen-Tipp. Bild-/Zeichnungs-Platzhalter sind entfernt.
+Die eingebettete PDF-Vorschau ist entfernt, damit kein 404-Feld in der App erscheint. Das PoseBook bleibt über den separaten Öffnen-Link erreichbar.
+PDF liegt direkt neben index.html und wird relativ über ./PoseBook_Digital.pdf geöffnet.
+Service-Worker-Cache: v37.
 
-GitHub-Installation:
-1. ZIP entpacken.
-2. Alle enthaltenen Dateien in das Hauptverzeichnis des Repositorys hochladen.
-3. Vorhandene Dateien überschreiben.
-4. PoseBook_Digital.pdf ebenfalls im Hauptverzeichnis belassen.
-5. Commit changes speichern.
-
-Nach Veröffentlichung die App vollständig schließen und erneut öffnen. Falls noch alte Inhalte erscheinen, die GitHub-Pages-Seite in Safari neu laden.
+Installation: Alle Dateien aus diesem ZIP ins Hauptverzeichnis des GitHub-Repositorys hochladen und vorhandene Dateien ersetzen. PoseBook_Digital.pdf muss ebenfalls dort liegen. Commit changes und Pages-Deployment abwarten.

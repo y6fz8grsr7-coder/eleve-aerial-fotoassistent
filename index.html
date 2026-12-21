@@ -152,12 +152,7 @@ hr{border:0;border-top:1px solid var(--line);margin:18px 0}
     <p class="muted" style="margin:0">Das digitale Posing-eBook mit bebilderten Beispielen und Anregungen für deine Shootings.</p>
    </div>
   </div>
-  <a class="button" href="PoseBook_Digital.pdf" target="_blank" rel="noopener" style="display:block;text-align:center;margin-top:14px;text-decoration:none">📖 PoseBook öffnen (162 Seiten)</a>
-  <details style="margin-top:12px">
-   <summary style="cursor:pointer;color:var(--accent);padding:8px 0">PoseBook direkt hier anzeigen</summary>
-   <iframe title="PoseBook Digital" src="PoseBook_Digital.pdf" loading="lazy" style="width:100%;height:70vh;border:1px solid var(--line);border-radius:12px;background:white;margin-top:10px"></iframe>
-   <p class="muted">Hinweis: Die direkte PDF-Anzeige hängt vom Browser ab. Falls sie auf dem iPhone nicht erscheint, bitte oben „PoseBook öffnen“ verwenden.</p>
-  </details>
+  <a class="button" href="./PoseBook_Digital.pdf" target="_blank" rel="noopener" style="display:block;text-align:center;margin-top:14px;text-decoration:none">📖 PoseBook öffnen (162 Seiten)</a>
  </div>
 
  <div class="notice">Tipp für die Kommunikation: Zeige die Pose zuerst selbst oder beschreibe immer nur eine kleine Veränderung auf einmal. Frage nach dem Wohlbefinden und respektiere persönliche Grenzen. Berührungen oder körperliche Korrekturen nur nach ausdrücklicher Zustimmung.</div>
@@ -197,7 +192,7 @@ const poseLibrary=[
 {c:"family",t:"Generationen-Portrait",d:"Personen in unterschiedlichen Höhen gruppieren, etwa sitzend und stehend. Köpfe leicht zueinander ausrichten.",s:"„Stellt euch so zusammen, dass ihr euch leicht zueinander dreht. Lasst etwas Nähe entstehen.“",p:"Alle Gesichter sichtbar halten und auf gleichmäßige Schärfe achten."}
 ];
 const poseNames={portrait:"Portrait & Beauty",men:"Männerportraits",fashion:"Fashion & Editorial",full:"Ganzkörper & Sitzposen",couple:"Paare & Hochzeit",maternity:"Babybauch",boudoir:"Boudoir & sinnliche Portraits",family:"Familie & Gruppen"};
-function renderPoses(){const cat=document.getElementById('poseCategory')?.value||'all',q=(document.getElementById('poseSearch')?.value||'').toLowerCase();const list=poseLibrary.filter(x=>(cat==='all'||x.c===cat)&&[x.t,x.d,x.s,x.p].join(' ').toLowerCase().includes(q));document.getElementById('poseList').innerHTML=list.length?list.map((x,i)=>`<div class="card pose-card"><div class="row" style="justify-content:space-between"><span class="pill">${poseNames[x.c]}</span><span class="muted">${i+1} / ${list.length}</span></div><h3 style="margin-top:10px">${x.t}</h3><p><b>Pose:</b> ${x.d}</p><p><b>So kannst du es sagen:</b> „${x.s}“</p><p><b>Fotografen-Tipp:</b> ${x.p}</p><button class="secondary" onclick="copyPose('${x.t.replace(/'/g,"\\'")}')">Anweisung kopieren</button></div>`).join(''):'<div class="card"><p>Keine passende Pose gefunden. Probiere einen anderen Suchbegriff.</p></div>'}
+function renderPoses(){const cat=document.getElementById('poseCategory')?.value||'all',q=(document.getElementById('poseSearch')?.value||'').toLowerCase();const list=poseLibrary.filter(x=>(cat==='all'||x.c===cat)&&[x.t,x.d,x.s,x.p].join(' ').toLowerCase().includes(q));document.getElementById('poseList').innerHTML=list.length?list.map((x,i)=>`<div class="card pose-card"><div class="row" style="justify-content:space-between"><span class="pill">${poseNames[x.c]}</span><span class="muted">${i+1} / ${list.length}</span></div><h3 style="margin-top:10px">${x.t}</h3><p><b>Pose:</b> ${x.d}</p><p><b>So kannst du es sagen:</b> „${x.s}“</p><p><b>Fotografen-Tipp:</b> ${x.p}</p><button class="secondary" onclick="copyPose('${x.t.replace(/'/g,"\\'")}')">Anweisung kopieren</button></div>`).join(''):'<div class="card"><p>Keine passende Pose gefunden.</p></div>'}
 function copyPose(title){const x=poseLibrary.find(p=>p.t===title);if(x){const s=`${x.t}\nPose: ${x.d}\nAnweisung: ${x.s}\nFotografen-Tipp: ${x.p}`;if(navigator.clipboard?.writeText)navigator.clipboard.writeText(s).then(()=>alert('Posen-Anweisung kopiert.')).catch(()=>alert(s));else alert(s)}}
 document.getElementById('poseCategory').addEventListener('change',renderPoses);
 document.getElementById('poseSearch').addEventListener('input',renderPoses);
