@@ -1,7 +1,16 @@
-ELEVÉ AERIAL Fotoassistent PRO 3.3 – PoseBook-Integration
+ELEVÉ AERIAL Fotoassistent PRO 3.4 – PoseBook only
 
-Upload all files and folders from this ZIP to the root of your GitHub Pages repository, replacing existing files. Keep the folders "poses" and "posebook" and all files inside them. Commit the changes.
+Diese Version enthält das PoseBook als einzige Bild-/Posen-Referenz.
+Die zusätzlichen Kohlezeichnungen und der Ordner "poses" wurden entfernt.
 
-The Posing Coach now contains a PoseBook section with a button to open the included 162-page PDF and an optional in-app PDF viewer. The original PDF is bundled unchanged in posebook/PoseBook_Digital.pdf. It is intentionally not precached during service-worker installation because it is a 17 MB document; it loads when opened and may then be cached by the service worker.
+GitHub-Installation:
+1. ZIP entpacken.
+2. Alle enthaltenen Dateien und Ordner in das Hauptverzeichnis des Repositorys hochladen.
+3. Vorhandene Dateien überschreiben.
+4. Den Ordner "posebook" vollständig mit hochladen; darin liegt PoseBook_Digital.pdf.
+5. Änderungen mit Commit changes speichern.
 
-The cache version has been updated to v33-posebook. If an older app view remains after deployment, close and reopen the installed app or refresh the GitHub Pages URL.
+Die App erwartet das PDF unter:
+posebook/PoseBook_Digital.pdf
+
+Der Service-Worker-Cache wurde auf v34-posebook-only aktualisiert.
