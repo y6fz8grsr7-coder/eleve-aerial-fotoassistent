@@ -25,6 +25,9 @@ label{display:block;color:var(--muted);font-size:13px;margin:12px 0 5px}select,i
 input[type=range]{width:100%;accent-color:var(--accent)}.rangeval{float:right;color:var(--text);font-weight:600}
 .bottom{position:fixed;z-index:5;bottom:0;left:0;right:0;background:#171e29;border-top:1px solid #344154;padding:8px max(8px,env(safe-area-inset-left)) calc(8px + env(safe-area-inset-bottom));display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
 .bottom button{flex:1 0 58px;border:0;background:transparent;color:var(--muted);padding:7px 2px;border-radius:12px;font-size:12px}.bottom button span{display:block;font-size:20px;margin-bottom:2px}.bottom button.active{background:#34445a;color:white}
+/* Pose-Karten: fehlerhafte Kohlezeichnungs-/Bildplatzhalter vollständig ausblenden */
+.pose-card img,.pose-card picture,.pose-card figure,.pose-card canvas,.pose-card svg,.pose-card video,.pose-card iframe,.pose-card [class*="image"],.pose-card [class*="Image"],.pose-card [class*="illustration"],.pose-card [class*="Illustration"],.pose-card [class*="visual"],.pose-card [class*="Visual"]{display:none!important}
+.pose-card{background:var(--panel)}
 .hidden{display:none!important}.favitem{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}
 hr{border:0;border-top:1px solid var(--line);margin:18px 0}
 @media(min-width:650px){main{padding:26px}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.tile{min-height:155px}}
