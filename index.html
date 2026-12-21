@@ -23,15 +23,15 @@ button{font:inherit;cursor:pointer}.primary,.secondary,.tabbtn{border:1px solid 
 .result-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.result-head h2{margin:0 0 4px}.muted{color:var(--muted)}.setting-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}.setting{padding:13px;border-radius:14px;background:#111923;border:1px solid #2e3b4c}.setting small{display:block;color:var(--muted);font-size:12px}.setting strong{font-size:18px}.card{margin:12px 0}.card h3{margin:0 0 8px;font-size:17px}.card p{margin:5px 0;color:#d1d9e3}.card ul{margin:8px 0;padding-left:20px;color:#d1d9e3}.notice{border-left:3px solid var(--accent);padding:10px 12px;background:#292719;border-radius:8px;color:#eee2c3;margin-top:12px}
 label{display:block;color:var(--muted);font-size:13px;margin:12px 0 5px}select,input[type=text],input[type=number]{width:100%;padding:12px;border:1px solid var(--line);border-radius:12px;background:#111923;color:var(--text);font:inherit}
 input[type=range]{width:100%;accent-color:var(--accent)}.rangeval{float:right;color:var(--text);font-weight:600}
-.bottom{position:fixed;z-index:5;bottom:0;left:0;right:0;background:#171e29;border-top:1px solid #344154;padding:8px max(8px,env(safe-area-inset-left)) calc(8px + env(safe-area-inset-bottom));display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
-.bottom button{flex:1 0 58px;border:0;background:transparent;color:var(--muted);padding:7px 2px;border-radius:12px;font-size:12px}.bottom button span{display:block;font-size:20px;margin-bottom:2px}.bottom button.active{background:#34445a;color:white}
+.bottom{position:fixed;z-index:5;bottom:0;left:0;right:0;background:#171e29;border-top:1px solid #344154;padding:8px max(8px,env(safe-area-inset-left)) calc(8px + env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(5,1fr);gap:2px}
+.bottom button{border:0;background:transparent;color:var(--muted);padding:7px 2px;border-radius:12px;font-size:12px}.bottom button span{display:block;font-size:20px;margin-bottom:2px}.bottom button.active{background:#34445a;color:white}
 .hidden{display:none!important}.favitem{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}
 hr{border:0;border-top:1px solid var(--line);margin:18px 0}
 @media(min-width:650px){main{padding:26px}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.tile{min-height:155px}}
 </style>
 </head>
 <body>
-<header><div class="kicker">DEIN ALL-IN-ONE FOTOCOACH · PRO 4.2</div><h1>ELEVÉ AERIAL</h1><p>Sony α7 III · DJI Mavic 4 Pro · Foto, Video & kreative Kombinationen</p></header>
+<header><div class="kicker">DEIN ALL-IN-ONE FOTOCOACH · PRO 3.0</div><h1>ELEVÉ AERIAL</h1><p>Sony α7 III · DJI Mavic 4 Pro · Foto, Video & kreative Kombinationen</p></header>
 <main>
 <section id="view-start">
  <div class="hero"><div style="font-size:30px">📸 🚁</div><h2>Dein ELEVÉ AERIAL Fotoassistent</h2><p>Eine App für deine komplette Foto- und Drohnenarbeit: Sony α7 III, DJI Mavic 4 Pro, Godox-Blitz und kreative Kombinations-Workflows.</p><div class="row" style="margin-top:14px"><span class="pill">SONY α7 III</span><span class="pill">MAVIC 4 PRO</span><span class="pill">GODOX AD200PRO</span></div></div>
@@ -123,16 +123,11 @@ hr{border:0;border-top:1px solid var(--line);margin:18px 0}
 <section id="view-fav" class="hidden">
  <h2 class="section">⭐ Favoriten & gespeicherte Einstellungen</h2><div class="card"><p class="muted">Speichere deine häufig verwendeten Setups direkt auf diesem Gerät.</p><div id="favorites"></div><button class="secondary" id="clearFav" style="margin-top:12px">Alle Favoriten löschen</button></div>
 </section>
-
-
-
-
 </main>
 <nav class="bottom">
  <button class="active" data-tab="start"><span>⌂</span>Sony</button><button data-tab="drone"><span>🚁</span>Drohne</button><button data-tab="creative"><span>✨</span>Kreativ</button><button data-tab="tools"><span>⚙</span>Tools</button><button data-tab="extras"><span>☰</span>Mehr</button>
 </nav>
 <script>
-
 const data={
 portrait:{name:"Porträt",emoji:"👤",desc:"Einzelporträt mit weichem Hintergrund",mode:"A (Blendenvorwahl)",ap:"f/1.8–f/2.8",shutter:"mind. 1/160 s",iso:"100–800 (Auto-ISO möglich)",wb:"Tageslicht oder AWB",focus:"AF-S bei ruhigem Model, Augen-AF aktivieren; flexibler Spot oder Gesichtserkennung.",light:"Fensterlicht oder große Softbox leicht seitlich; Reflektor auf der Schattenseite.",lens:"85 mm für klassische Porträts; 50 mm für mehr Umgebung.",tips:["Auge auf der kamera-näheren Seite priorisieren.","Bei sehr offener Blende exakt auf das Auge fokussieren.","Für beide Augen scharf: etwas abblenden, z. B. f/2.8–f/4."]},
 beauty:{name:"Beauty & Fashion",emoji:"💄",desc:"Detailreiche Beauty- und Fashion-Aufnahmen",mode:"M oder A",ap:"f/4–f/8",shutter:"1/160–1/200 s (mit Blitz)",iso:"ISO 100",wb:"Blitz / manueller Kelvinwert",focus:"AF-S + Augen-AF; bei Details flexible Spotmessung.",light:"Beauty Dish oder Softbox frontal/leicht oberhalb; Aufheller unter dem Gesicht.",lens:"85 mm für Beauty, 50 mm für Fashion mit Umgebung.",tips:["Auf Hautdetails und Make-up achten; bei Bedarf manuell feinjustieren.","Blitzbelichtung über Blitzleistung steuern, Umgebungslicht separat kontrollieren.","Vor der Serie Weißabgleich und Belichtung prüfen."]},
@@ -146,9 +141,7 @@ night:{name:"Nachtfotografie",emoji:"🌙",desc:"Stadt, Lichter und Nachtstimmun
 let currentScenario=null;
 const scenariosEl=document.getElementById('scenarios');
 Object.entries(data).forEach(([key,d])=>{let b=document.createElement('button');b.className='tile';b.innerHTML=`<span class="emoji">${d.emoji}</span><b>${d.name}</b><small>${d.desc}</small>`;b.onclick=()=>showScenario(key);scenariosEl.appendChild(b)});
-
-
-function switchTab(tab){document.querySelectorAll('main>section').forEach(s=>s.classList.add('hidden'));document.getElementById('view-'+tab).classList.remove('hidden');document.querySelectorAll('.bottom button').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));if(tab==='focus')updateFocus();if(tab==='light')updateLight();if(tab==='tools'){updateDof();updateShutter()}if(tab==='fav')renderFav();if(tab==='drone')updateND();}
+function switchTab(tab){document.querySelectorAll('main>section').forEach(s=>s.classList.add('hidden'));document.getElementById('view-'+tab).classList.remove('hidden');document.querySelectorAll('.bottom button').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));if(tab==='focus')updateFocus();if(tab==='light')updateLight();if(tab==='tools'){updateDof();updateShutter()}if(tab==='fav')renderFav();if(tab==='drone')updateND()}
 document.querySelectorAll('.bottom button').forEach(b=>b.onclick=()=>switchTab(b.dataset.tab));
 function showScenario(key){currentScenario=key;const d=data[key],lens=document.getElementById('lens').value;const el=document.getElementById('view-detail');el.innerHTML=`<div class="row"><button class="secondary" onclick="switchTab('start')">← Zurück</button><span class="pill">PRO-Empfehlung</span></div><div class="card"><div class="result-head"><div><h2>${d.emoji} ${d.name}</h2><div class="muted">${d.desc}</div></div><button class="primary" onclick="saveFavorite('${key}')">★ Speichern</button></div><div class="setting-grid"><div class="setting"><small>Aufnahmemodus</small><strong>${d.mode}</strong></div><div class="setting"><small>Blende</small><strong>${d.ap}</strong></div><div class="setting"><small>Verschlusszeit</small><strong>${d.shutter}</strong></div><div class="setting"><small>ISO</small><strong>${d.iso}</strong></div><div class="setting"><small>Weißabgleich</small><strong>${d.wb}</strong></div><div class="setting"><small>Objektiv – dein Setup</small><strong style="font-size:15px">${lens}</strong></div></div></div><div class="card"><h3>🎯 Fokus-Empfehlung</h3><p>${d.focus}</p></div><div class="card"><h3>💡 Licht & Aufbau</h3><p>${d.light}</p></div><div class="card"><h3>🔍 Objektiv-Tipp</h3><p>${d.lens}</p></div><div class="card"><h3>✓ Profi-Tipps</h3><ul>${d.tips.map(t=>`<li>${t}</li>`).join('')}</ul></div><div class="notice">Diese Werte sind sinnvolle Startpunkte – prüfe Belichtung, Histogramm und Schärfe am konkreten Motiv. Die Sony α7 III kann je nach Firmware und Objektiv leicht abweichende Optionen anzeigen.</div>`;document.querySelectorAll('main>section').forEach(s=>s.classList.add('hidden'));el.classList.remove('hidden')}
 

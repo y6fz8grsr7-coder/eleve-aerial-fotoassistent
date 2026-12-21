@@ -6,7 +6,6 @@
   "display": "standalone",
   "background_color": "#10141b",
   "theme_color": "#171b23",
-  "description": "All-in-One Fotoassistent für Sony α7 III, DJI Mavic 4 Pro und Foto Academy PRO.",
   "icons": [
     {
       "src": "icon-192.png",
@@ -18,5 +17,6 @@
       "sizes": "512x512",
       "type": "image/png"
     }
-  ]
+  ],
+  "description": "All-in-One Foto- und Drohnenassistent für Sony α7 III und DJI Mavic 4 Pro."
 }
